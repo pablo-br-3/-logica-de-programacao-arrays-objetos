@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arrays e Objetos</title>
+    <style>
+        table{
+             border-collapse: collapse;
+        }
+        table th,tr,td{
+            text-align: center;
+           padding: 1em;
+            border: 1px solid black;
+        }
+        table  tr :nth-child(3){
+            text-align: right;
+        }
+     
+     
+    </style>
+</head>
+<body>
+    <h1>Tabela de produtos</h1>
+    <table id="tabela">
+        <thead>
+            <tr>
+                <th>produto</th>
+                <th>preço</th>
+                <th>Quantidade em estoque</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <!-- <td>Caneta</td>
+                <td>R$ 2.00</td>
+                <td>3</td> -->
+            </tr>
+        </tbody>
+        <tfoot></tfoot>
+    </table>
+    <script>
+         const produtos = [
+            {nome:"Caneta",preco:2,Quantidade:3 },
+            {nome:"Lápis",preco:1,Quantidade:10 },
+            {nome:"Borracha",preco:1,Quantidade:20 },
+            {nome:"Tesoura",preco:2,Quantidade:5 },
+            {nome:"Mochila",preco:15,Quantidade:2 },
+            {nome:"Caderno",preco:10,Quantidade:30 },
+            {nome:"Livro",preco:8,Quantidade:20 },
+            {nome:"Régua",preco:0.5,Quantidade:10 },
+            {nome:"Lápis de Cor",preco:1.5,Quantidade:15 },
+         ]
+         
+         const tabela = document.getElementById("tabela")
+         for(let i = 0;i<=produtos.length;i++){
+            tabela.innerHTML += `<tr><td>${produtos[i].nome}</td> <td>R$${produtos[i].preco.toFixed(2)}</td> <td>${produtos[i].Quantidade}</td></tr>`
+         }
+    </script>
+</body>
+</html>

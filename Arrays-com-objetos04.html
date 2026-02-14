@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>informações de um aluno</title>
+    
+</head>
+<body>
+    <h1>Notas do aluno</h1>
+    <div id="output">
+        <!-- <h2>nome 1</h2>
+        <p>Notas:</p>
+        <ul>
+            <li>1</li>
+            <li>3</li>
+            <li>3</li>
+            <li>8</li>
+        </ul>
+        <p>Média:3</p>
+        <p>Aprovado? Não</p> -->
+    </div>
+ <script>
+     let soma = 0
+     let media = 0
+    //  let aprovado = false
+    
+const aluno = {
+    nome:"Pablo",
+    notas:[3,7,4,6]
+   
+}
+const output = document.getElementById("output")
+output.innerHTML = "<h2>Aluno: " + aluno.nome + "</h2>"
+output.innerHTML += `<p>Notas :</p>`
+for(let i = 0;i<=aluno.notas.length;i++){
+    if(aluno.notas[i]==parseInt(aluno.notas[i])){
+  
+    soma += aluno.notas[i]
+    media =soma / aluno.notas.length
+   
+    output.innerHTML += "<ul><li>"+ aluno.notas[i] +"</ul></li>"
+    
+}
+
+
+
+
+}
+    let aprovado = (media>=5) ? "Sim" : "Não"
+
+output.innerHTML += `<p>Média : ${media.toFixed(1)}</p>`
+    output.innerHTML += `<p>Aprovado ? ${aprovado}</p>`
+
+ </script>
+   
+</body>
+</html>

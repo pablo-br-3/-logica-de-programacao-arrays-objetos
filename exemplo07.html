@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+    <title>Document</title>
+</head>
+<body>
+    <h1>exemplo 07</h1>
+    <script>
+        const numeros = ["",5,"qualquer texto",null,true,10,7,3,13,20,50,0,100,30,60]
+    let booleano = false
+      let x = 0
+     let n =parseInt(numeros.length / 2) 
+    
+      while(x<=numeros.length){
+             x++
+   
+       if(numeros[x]!== parseInt(numeros[x])){
+        booleano = true
+       }
+ 
+      }
+
+      alert("A array contém um valor diferente de número?" + booleano)
+    </script>
+</body>
+</html>

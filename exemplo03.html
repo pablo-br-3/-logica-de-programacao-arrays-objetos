@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>exemplo 03</h1>
+    <script>
+        const diaSemana = ["domingo","segunda-feira","terça-feira","quarta-feira","quinta-feira","sexta-feira","sábado"]
+        let dia = new Date()
+        let diasemana = dia.getDay()
+     diasemana = diaSemana[diasemana]
+     
+        document.write("Hoje é " + diasemana)
+    /*  new Date().getDay()
+    0 - domingo
+    1 - segunda-feira
+    2 - terça-feira
+    3 - quarta-feira
+    4 - quinta-feira
+    5 - sexta-feira
+    6 - sábado
+    
+    */
+    </script>
+</body>
+</html>

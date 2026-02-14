@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>informações de um aluno</title>
+    
+</head>
+<body>
+    <h1>Notas dos alunos</h1>
+    <div id="output">
+        <!-- <h2>nome 1</h2>
+        <p>Notas:</p>
+        <ul>
+            <li>1</li>
+            <li>3</li>
+            <li>3</li>
+            <li>8</li>
+        </ul>
+        <p>Média:3</p>
+        <p>Aprovado? Não</p> -->
+    </div>
+ <script>
+     let soma = 0
+     let media = 0
+
+    //  let aprovado = false
+    const output = document.getElementById("output")
+    let outputhtml = ""
+  
+const alunos = [{
+    nome:"Pablo",
+    notas:[5,5,4,6] },
+{
+    nome:"Richard",
+    notas:[4,4,6,8]},
+    {nome:"Ricardo",
+     notas:[5,5,3,7]
+    },
+    {nome:"Daniel",
+     notas:[7,4,2,8]
+    },
+    {nome:"Steve",
+     notas:[1,1,2,6]
+    },
+    {nome:"Larissa",
+     notas:[7,3,9,8]
+    },
+    {nome:"Manuel",
+     notas:[7,3,5,8]
+    },
+    {nome:"Emmanuele",
+     notas:[4,7,5,2]
+    }
+
+
+]
+
+
+
+  
+for(let prop in alunos) {
+ 
+  outputhtml += "<ul><li><h2>" + alunos[prop].nome+"</h2>"
+    for(let x = 0;x<=alunos[prop].notas.length;x++){
+        media = soma / alunos[prop].notas.length
+        if(alunos[prop].notas[x]== parseInt(alunos[prop].notas[x])){
+             soma+= alunos[prop].notas[x]
+          
+         
+    outputhtml +="<ul><li>"+alunos[prop].notas[x] +"</li></ul>"
+    
+    }
+  
+      if(x==alunos[prop].notas.length){
+             
+                soma=0  
+            
+               
+             }
+    }
+    outputhtml +=  "</li></ul>"
+    let aprovado = (media>=5) ? "Sim" : "Não"
+      outputhtml +="<p>  Média : "+ media+"</p>"
+        outputhtml +="<p>  Aprovado ? "+ aprovado+"</p>"
+    
+  
+             
+
+
+ 
+ 
+
+
+} 
+
+   
+output.innerHTML = outputhtml
+outputhtml += `<p>Média : ${media.toFixed(1)}</p>`
+   
+
+ </script>
+   
+</body>
+</html>

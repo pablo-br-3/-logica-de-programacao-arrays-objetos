@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Objetos 04</h1>
+    <script>
+let nome =prompt("Digite um nome")
+let email = prompt("Digite um email")
+let usuario = {}
+usuario.nome = nome
+usuario.email = email
+
+//loop for .. in serve para interagir com um objeto
+for(let prop in usuario){
+    console.log(usuario[prop])
+}
+    </script>
+</body>
+</html>
